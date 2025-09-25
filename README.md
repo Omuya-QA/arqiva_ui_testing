@@ -124,6 +124,18 @@ tests/
 
 ## 🚀 Running Tests
 
+# Activate virtual environment (macOS/Linux)
+
+source venv/bin/activate
+
+# Upgrade pip
+
+pip install --upgrade pip
+
+# Install dependencies (force reinstall to avoid conflicts)
+
+pip install -r requirements.txt --force-reinstall
+
 ### Basic Test Execution
 
 ```bash
